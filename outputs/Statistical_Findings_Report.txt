@@ -1,0 +1,127 @@
+
+====================================================
+       STATISTICAL FINDINGS REPORT
+       RETAIL CUSTOMER SALES ANALYSIS
+====================================================
+
+1. PROJECT OVERVIEW
+-------------------
+This project analyzes retail customer sales data
+using statistical methods and regression analysis.
+
+2. DESCRIPTIVE STATISTICS
+-------------------------
+            Mean    Median      Mode      Variance  Standard Deviation   Minimum     Maximum       25%       50%       75%       IQR
+Sales   10942.87   4835.20    258.73  2.103878e+08            14504.75     28.70   122950.97   1816.57   4835.20  14066.12  12249.54
+Profit   3582.40   1530.36     19.47  2.413400e+07             4912.64      9.17    47233.61    574.08   1530.36   4528.59   3954.51
+Age        36.23     36.00     18.00  2.476100e+02               15.74    -12.00      999.00     29.00     36.00     43.00     14.00
+Income  55023.81  48897.51  15000.00  1.382607e+09            37183.43  15000.00  1750890.41  37057.02  48897.51  65395.97  28338.94
+
+3. CONFIDENCE INTERVAL (95%)
+----------------------------
+Average Sales: 10942.87
+Lower Limit: 10605.04
+Upper Limit: 11280.69
+
+4. T-TEST (NORTH VS SOUTH)
+--------------------------
+H0: Average sales are equal.
+H1: Average sales are different.
+
+Test Used: Independent Welch's T-Test
+T-Statistic: 0.3183
+P-Value: 0.750278
+Decision: Fail to Reject H0
+
+Conclusion: The test compares average sales
+between North and South regions.
+
+5. ANOVA TEST
+-------------
+H0: Average sales are equal across four regions.
+H1: At least one region has a different average.
+
+Test Used: One-Way ANOVA
+F-Statistic: 0.9677
+P-Value: 0.406882
+Decision: Fail to Reject H0
+
+Conclusion: This test compares average sales
+across North, South, East and West regions.
+
+6. CHI-SQUARE TEST
+------------------
+H0: Customer Segment and Product Category
+are independent.
+
+H1: Both variables are associated.
+
+Test Used: Chi-Square Test of Independence
+Chi-Square Statistic: 3.8393
+Degrees of Freedom: 8
+P-Value: 0.871326
+Decision: Fail to Reject H0
+
+Conclusion: This test checks the association
+between customer segments and product categories.
+
+7. CORRELATION ANALYSIS
+-----------------------
+H0: Discount and Profit have no linear correlation.
+H1: Discount and Profit have a linear correlation.
+
+Test Used: Pearson Correlation
+Correlation Coefficient: -0.1080
+P-Value: 0.000000
+Decision: Reject H0
+
+Conclusion: Correlation shows the relationship
+between Discount and Profit.
+Correlation does not prove causation.
+
+8. SIMPLE LINEAR REGRESSION
+---------------------------
+Dependent Variable: Sales
+Independent Variable: Quantity
+
+Intercept: -508.3121
+Quantity Coefficient: 3806.3135
+R-Squared: 0.1372
+P-Value: 0.000000
+
+9. MULTIPLE LINEAR REGRESSION
+-----------------------------
+Dependent Variable: Sales
+Independent Variables: Quantity, Discount, Income
+
+R-Squared: 0.1547
+Adjusted R-Squared: 0.1543
+
+Coefficients:
+const        1833.4909
+Quantity     3880.9176
+Discount   -13875.9778
+Income          0.0049
+
+P-Values:
+const       0.000467
+Quantity    0.000000
+Discount    0.000000
+Income      0.263339
+
+10. FINAL CONCLUSION
+--------------------
+The project applied descriptive statistics,
+confidence intervals, hypothesis testing,
+correlation and regression techniques.
+
+The analysis helps understand regional sales,
+customer purchasing patterns and relationships
+between business variables.
+
+All conclusions are based on the calculated
+statistical results.
+
+====================================================
+              END OF REPORT
+====================================================
